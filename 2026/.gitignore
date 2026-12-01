@@ -1,0 +1,8 @@
+# Puzzle inputs
+input.txt
+
+# Rust build artifacts and generated files
+target/
+Cargo.lock
+*.rs.bk
+*.pdb
